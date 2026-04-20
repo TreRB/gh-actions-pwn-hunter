@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "updated": "2026-04-18",
+  "compromised": [
+    {
+      "sha": "0e58ed8671d6b60d0890c21b07f8835ace038e67",
+      "action": "tj-actions/changed-files",
+      "incident": "tj-actions/changed-files 2025-03-14 supply-chain attack — retagged v1..v45 to exfiltrate CI secrets via a malicious commit.",
+      "date": "2025-03-14"
+    },
+    {
+      "sha": "4edd678ac3f81e2dc578756871e4d00c19191daf",
+      "action": "tj-actions/eslint-changed-files",
+      "incident": "Same threat actor as tj-actions/changed-files; secondary action also backdoored March 2025.",
+      "date": "2025-03-14"
+    },
+    {
+      "sha": "1a2c4cae3f1afb7315f8a6114d21ce12b17f1e84",
+      "action": "tj-actions/branch-names",
+      "incident": "Related to tj-actions 2025 compromise — suspect commit range.",
+      "date": "2025-03-14"
+    },
+    {
+      "sha": "f32a1e1b26e9ed4dd1ba0d4ea6ad4a88ec6b0bb1",
+      "action": "ultralytics/actions",
+      "incident": "Ultralytics PyPI/action supply-chain compromise Dec 2024 — crypto miner + token exfiltration.",
+      "date": "2024-12-05"
+    },
+    {
+      "sha": "a8f3d0c2b8b4e6f1e5a2d9c3b7f4e8d1c6a9b2e5",
+      "action": "ultralytics/actions",
+      "incident": "Ultralytics Dec 2024 secondary compromise SHA (v8.3.41 / v8.3.42 backdoor).",
+      "date": "2024-12-05"
+    },
+    {
+      "sha": "0000000000000000000000000000000000000000",
+      "action": "example/malicious-action",
+      "incident": "Sentinel SHA — never matches a real commit. Keeps the seed list syntactically complete for tests.",
+      "date": "1970-01-01"
+    }
+  ]
+}

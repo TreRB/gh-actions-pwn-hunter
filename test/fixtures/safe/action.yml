@@ -1,0 +1,20 @@
+name: 'Safe composite — inputs flow through env and validate'
+description: Composite action that pipes inputs via env and validates.
+
+inputs:
+  severity:
+    description: Severity label
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        SEV: ${{ inputs.severity }}
+      run: |
+        case "$SEV" in
+          low|medium|high|critical) ;;
+          *) echo "invalid severity" >&2; exit 1 ;;
+        esac
+        echo "severity is $SEV"

@@ -1,0 +1,12 @@
+/gh-actions-pwn-hunter
+/valtik-gh-actions-pwn-hunter
+/dist/
+/bin/
+*.test
+*.out
+*.log
+.coverage
+coverage.out
+.idea/
+.vscode/
+.DS_Store

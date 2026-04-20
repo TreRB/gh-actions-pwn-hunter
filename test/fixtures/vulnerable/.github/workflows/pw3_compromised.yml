@@ -1,0 +1,17 @@
+name: PW3 vulnerable — pinned to compromised tj-actions SHA
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  changed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - id: changed-files
+        uses: tj-actions/changed-files@0e58ed8671d6b60d0890c21b07f8835ace038e67
+      - run: echo "changed=${{ steps.changed-files.outputs.all_changed_files }}"

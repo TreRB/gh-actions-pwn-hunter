@@ -1,0 +1,15 @@
+name: Labeler (safe — pull_request_target, no PR-head checkout)
+
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+
+permissions:
+  pull-requests: write
+  contents: read
+
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@11bd71901bbe5b1630ceea73d27597364c9af683

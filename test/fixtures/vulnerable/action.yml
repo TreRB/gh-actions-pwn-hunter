@@ -1,0 +1,15 @@
+name: 'Vulnerable composite — input flows into shell (PW7)'
+description: Composite action that interpolates an unchecked input.
+
+inputs:
+  command:
+    description: Command to run
+    required: true
+
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        echo "About to run: ${{ inputs.command }}"
+        eval "${{ inputs.command }}"
